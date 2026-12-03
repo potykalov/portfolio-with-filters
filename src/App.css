@@ -1,0 +1,14 @@
+.button {
+  padding: 5px 10px;
+  color: #555555;
+  font-family: inherit;
+  background-color: #ffffff;
+  border: 1px solid #555555;
+  user-select: none;
+  cursor: pointer;
+}
+
+.button--selected {
+  color: #ffffff;
+  background-color: #555555;
+}

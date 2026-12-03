@@ -1,5 +1,8 @@
-import './App.css';
+import "./App.css";
+import Portfolio from "./components/Portfolio.jsx";
 
-function App() {}
+function App() {
+  return <Portfolio />;
+}
 
 export default App;
